@@ -1,0 +1,11 @@
+@use "./base/reset";
+@use "./base/variables.scss";
+
+// Components
+@use "../components/scss/main.scss";
+
+#root {
+  font-family: var(--font-family);
+  background-color: #161414;
+  height: 100vh;
+}
