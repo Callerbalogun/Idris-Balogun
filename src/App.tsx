@@ -1,9 +1,11 @@
-import { Header } from "./components";
+import { AboutSection, Header, HomeSection } from "./components";
 
 function App() {
   return (
-    <div>
+    <div className="main-container">
       <Header />
+      <HomeSection />
+      <AboutSection />
     </div>
   );
 }

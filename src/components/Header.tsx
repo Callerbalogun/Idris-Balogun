@@ -33,7 +33,11 @@ const Header = () => {
         ))}
       </div>
       <button>Contact Me</button>
-      <Navbar sections={sections} />
+      <Navbar
+        sections={sections}
+        active={activeSection}
+        handleClick={handleClick}
+      />
     </div>
   );
 };

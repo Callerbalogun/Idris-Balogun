@@ -7,5 +7,21 @@
 #root {
   font-family: var(--font-family);
   background-color: #161414;
+  color: #fff;
   height: 100vh;
+  overflow: auto;
+}
+
+.main-container {
+  width: 100%;
+
+  // @media screen and (min-width: 520px) {
+  //   display: flex;
+  //   flex-direction: column;
+  //   // justify-content: center;
+  // }
+
+  // @media screen and (min-width: 769px) {
+  //   padding: 1rem 10rem;
+  // }
 }

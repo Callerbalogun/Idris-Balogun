@@ -1,0 +1,38 @@
+.stack-container {
+  flex: 1;
+  display: flex;
+  gap: 2rem;
+  min-width: 270px;
+  padding: 1rem;
+  border: 1px solid #484848;
+  border-radius: 0.5rem;
+
+  &:hover {
+    cursor: pointer;
+    background-color: #3e3e3e;
+    transform: scale(105%);
+    transition: transform 1s, background-color 0.7s;
+  }
+
+  > :first-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #282828;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.5rem;
+  }
+
+  img {
+    height: 25px;
+  }
+
+  h2 {
+    font-weight: var(--font-weight-b);
+  }
+
+  p {
+    color: #858181;
+  }
+}
