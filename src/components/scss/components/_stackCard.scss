@@ -6,12 +6,15 @@
   padding: 1rem;
   border: 1px solid #484848;
   border-radius: 0.5rem;
+  user-select: none;
 
   &:hover {
     cursor: pointer;
     background-color: #3e3e3e;
-    transform: scale(105%);
-    transition: transform 1s, background-color 0.7s;
+    transform: scale(1.03);
+    transition:
+      transform 1s,
+      background-color 0.7s;
   }
 
   > :first-child {

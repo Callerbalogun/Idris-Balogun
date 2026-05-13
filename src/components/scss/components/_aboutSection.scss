@@ -1,8 +1,10 @@
 .about-container {
+  scroll-margin-top: 4rem;
+
   > :first-child {
     margin: 3rem 1rem;
     padding: 2rem;
-    background-color: #2f2c31;
+    background-color: #2e2c30;
     border-radius: 10px;
     //   box-shadow: 2px 2px 5px 1px rgb(57, 57, 57);
 
@@ -50,6 +52,10 @@
       flex-wrap: wrap;
       gap: 2rem;
     }
+
+    @media screen and (min-width: 769px) {
+      margin-inline: 0;
+    }
   }
 
   //    @media screen and (min-width: 520px) {
@@ -59,4 +65,8 @@
   @media screen and (min-width: 769px) {
     padding: 1rem 5rem;
   }
+
+  // @media screen and (min-width: 1500px) {
+  //   padding-inline: 20%;
+  // }
 }

@@ -25,7 +25,7 @@ const stacks = [
 
 const AboutSection = () => {
   return (
-    <div className="about-container">
+    <div id="about" className="about-container">
       <div>
         <p>
           A dedicated mobile engineer with 2+ years of experience specializing

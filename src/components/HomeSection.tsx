@@ -5,8 +5,15 @@ import { FaDownload, FaArrowDown } from "react-icons/fa6";
 const HomeSection = () => {
   const { lgUp } = useDeviceSize();
 
+  const handleScroll = (id: string) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
-    <section className="home-container">
+    <section id="home" className="home-container">
       <div>
         <div>
           <img src={Avatar} alt="avatar" height={40} />
@@ -15,10 +22,12 @@ const HomeSection = () => {
         </div>
         <h1>Building Scalable Modern Websites for the Future.</h1>
         <div>
-          <button onClick={() => console.log("Downloading...")}>
-            Download CV <FaDownload size={15} />
-          </button>
-          <button onClick={() => console.log("Going Down...")}>
+          <a href="/cv.pdf" download="Idris_Balogun_CV.pdf">
+            <button>
+              Download CV <FaDownload size={15} />
+            </button>
+          </a>
+          <button onClick={() => handleScroll("footer")}>
             Scroll down <FaArrowDown size={15} />
           </button>
         </div>

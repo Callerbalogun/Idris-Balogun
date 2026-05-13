@@ -1,11 +1,26 @@
-import { AboutSection, Header, HomeSection } from "./components";
+import {
+  AboutSection,
+  ContactSection,
+  Header,
+  HomeSection,
+  WorkSection,
+} from "./components";
 
 function App() {
+  const year = new Date().getFullYear();
+
   return (
     <div className="main-container">
       <Header />
-      <HomeSection />
-      <AboutSection />
+      <main>
+        <HomeSection />
+        <AboutSection />
+        <WorkSection />
+        <ContactSection />
+      </main>
+      <footer id="footer">
+        <span>&copy; {year}</span> Callerbalogun
+      </footer>
     </div>
   );
 }

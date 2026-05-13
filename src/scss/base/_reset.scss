@@ -55,6 +55,10 @@ textarea:not([rows]) {
   min-height: 10em;
 }
 
+fieldset {
+  border: none;
+}
+
 :target {
   scroll-margin-block: 5ex;
 }

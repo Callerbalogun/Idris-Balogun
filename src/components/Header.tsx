@@ -5,6 +5,7 @@ const sections = [
   { label: "Home", id: "home" },
   { label: "About", id: "about" },
   { label: "Work", id: "work" },
+  { label: "Contact", id: "contact" },
 ];
 
 const Header = () => {
@@ -22,7 +23,7 @@ const Header = () => {
     <div className="header-container">
       <img src="/IB_White.png" alt="Logo" height={30} width={100} />
       <div>
-        {sections.map((section) => (
+        {sections.slice(0, 3).map((section) => (
           <span
             key={section.id}
             onClick={() => handleClick(section.id)}
@@ -32,7 +33,7 @@ const Header = () => {
           </span>
         ))}
       </div>
-      <button>Contact Me</button>
+      <button onClick={() => handleClick("contact")}>Contact Me</button>
       <Navbar
         sections={sections}
         active={activeSection}

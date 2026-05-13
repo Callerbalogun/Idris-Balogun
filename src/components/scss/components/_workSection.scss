@@ -1,0 +1,20 @@
+.work-container {
+  padding: 5rem 1rem 1rem;
+
+  h1 {
+    font-weight: var(--font-weight-m);
+    margin-bottom: 2rem;
+  }
+
+  > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+  }
+
+  @media screen and (min-width: 769px) {
+    padding-inline: 5rem;
+  }
+}
