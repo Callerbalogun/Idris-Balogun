@@ -1,8 +1,4 @@
-import Hero from "./images/Idris-Pro.webp";
 import Avatar from "./images/IMG_20210329_103028_319-Small.png";
-import MultiStep from "./images/Multi-step-form.png";
-import Proshop from "./images/Proshop.png";
-import RestCountry from "./images/Rest-country.png";
 import CSS from "./logos/css-3.png";
 import Html from "./logos/html-5.png";
 import Js from "./logos/js.png";
@@ -19,11 +15,7 @@ import LinkedIn from "./logos/Platform=LinkedIn, Color=Negative.svg";
 import Discord from "./logos/Platform=Discord, Color=Negative.svg";
 
 export {
-  Hero,
   Avatar,
-  MultiStep,
-  Proshop,
-  RestCountry,
   CSS,
   Html,
   Js,

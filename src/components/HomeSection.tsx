@@ -1,6 +1,8 @@
-import { Hero, Avatar } from "../assets";
+import { Image } from "@imagekit/react";
+import { Avatar } from "../assets";
 import { useDeviceSize } from "react-device-sizes";
 import { FaDownload, FaArrowDown } from "react-icons/fa6";
+import Images from "./Images";
 
 const HomeSection = () => {
   const { lgUp } = useDeviceSize();
@@ -34,7 +36,12 @@ const HomeSection = () => {
       </div>
       {lgUp && (
         <div>
-          <img src={Hero} alt="hero" loading="lazy" />
+          <Images>
+            <Image
+              src="https://ik.imagekit.io/jivnxg7rg/gradient-hero.png"
+              alt="hero"
+            />
+          </Images>
         </div>
       )}
     </section>

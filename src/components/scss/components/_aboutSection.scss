@@ -1,9 +1,11 @@
 .about-container {
+  padding: 1rem;
+  margin-inline: auto;
   scroll-margin-top: 4rem;
 
   > :first-child {
     margin: 3rem 1rem;
-    padding: 2rem;
+    padding: 1.75rem;
     background-color: #2e2c30;
     border-radius: 10px;
     //   box-shadow: 2px 2px 5px 1px rgb(57, 57, 57);
@@ -33,6 +35,10 @@
         color: #858181;
       }
     }
+
+    @media screen and (min-width: 768px) {
+      padding: 3rem;
+    }
   }
 
   > :last-child {
@@ -48,9 +54,9 @@
     }
 
     > div {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 2rem;
+      display: grid;
+      gap: 0.75rem;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     }
 
     @media screen and (min-width: 769px) {
@@ -58,15 +64,24 @@
     }
   }
 
-  //    @media screen and (min-width: 520px) {
-  //     padding: 1rem 4rem;
-  //   }
-
-  @media screen and (min-width: 769px) {
-    padding: 1rem 5rem;
+  @media screen and (min-width: 640px) {
+    max-width: 640px;
   }
 
-  // @media screen and (min-width: 1500px) {
-  //   padding-inline: 20%;
-  // }
+  @media screen and (min-width: 768px) {
+    max-width: 768px;
+  }
+
+  @media screen and (min-width: 1024px) {
+    max-width: 1024px;
+  }
+
+  @media screen and (min-width: 1200px) {
+    max-width: 1200px;
+    align-items: center;
+  }
+
+  @media screen and (min-width: 1536px) {
+    max-width: 1536px;
+  }
 }
