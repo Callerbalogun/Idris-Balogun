@@ -24,7 +24,10 @@ const HomeSection = () => {
         </div>
         <h1>Building Scalable Modern Websites for the Future.</h1>
         <div>
-          <a href="/cv.pdf" download="Idris_Balogun_CV.pdf">
+          <a
+            href={`${import.meta.env.BASE_URL}Idris%20Balogun%20resume.pdf`}
+            download="Idris_Balogun_CV.pdf"
+          >
             <button>
               Download CV <FaDownload size={15} />
             </button>

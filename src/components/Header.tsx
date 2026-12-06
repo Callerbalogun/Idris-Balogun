@@ -21,7 +21,12 @@ const Header = () => {
 
   return (
     <div className="header-container">
-      <img src="/IB_White.png" alt="Logo" height={30} width={100} />
+      <img
+        src={`${import.meta.env.BASE_URL}IB_White.png`}
+        alt="Logo"
+        height={30}
+        width={100}
+      />
       <div>
         {sections.slice(0, 3).map((section) => (
           <span
